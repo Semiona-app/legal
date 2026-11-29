@@ -52,6 +52,6 @@ npx serve out      # preview the export
 
 Hosted on the Semiona **Dokploy** server and served at **https://legal.semiona.com** (auto-SSL via Let's Encrypt).
 
-The `Dockerfile` builds the static export and serves it with a tiny nginx (`nginx.conf` maps clean URLs like `/privacy` onto the exported `/privacy.html`). Dokploy is pointed at this repo (`main`), builds the image, and routes `legal.semiona.com` to it. No `NEXT_PUBLIC_BASE_PATH` is set, so the site lives at the domain root.
+The `Dockerfile` builds the static export and serves it with a tiny nginx (`nginx.conf` maps clean URLs like `/privacy` onto the exported `/privacy.html`). Dokploy is pointed at this repo's `production` branch, builds the image, and routes `legal.semiona.com` to it. No `NEXT_PUBLIC_BASE_PATH` is set, so the site lives at the domain root.
 
-To deploy: push to `main` (Dokploy auto-deploys) or trigger a redeploy in the Dokploy app. Build it locally with `docker build -t semiona-legal . && docker run -p 8080:80 semiona-legal`.
+To deploy: merge to `main`, then fast-forward `production` to it (`git push origin main:production`); Dokploy auto-deploys pushes to `production`. Only @aymanaboelela can push `production`, and `main` needs his approval on every pull request. Build it locally with `docker build -t semiona-legal . && docker run -p 8080:80 semiona-legal`.
