@@ -16,7 +16,7 @@ export const CONTACT = {
 };
 
 /** Date each document was last reviewed (ISO). Shown as the "last updated" stamp. */
-export const LAST_UPDATED = "2026-07-20";
+export const LAST_UPDATED = "2026-12-28";
 
 /**
  * next/image with `unoptimized` does NOT prepend basePath, so every static

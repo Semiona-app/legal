@@ -108,24 +108,72 @@ const privacyAr: LegalDocument = {
             "تخصيص المحتوى والاقتراحات والإعلانات بناءً على اهتماماتك ودولتك والفئة العمرية.",
             "إرسال الإشعارات التشغيلية (رسائل، طلبات، تحديثات الطلبات، تذكيرات الاشتراك).",
             "قياس الأداء وتحسين التطبيق واكتشاف الأعطال ومنع إساءة الاستخدام.",
+            "مراجعة البلاغات وتطبيق شروط الاستخدام، بما في ذلك مراجعة المحادثات المُبلَّغ عنها بالذكاء الاصطناعي وحظر الأجهزة (راجع البند 4).",
             "الامتثال للالتزامات القانونية والاستجابة للطلبات المشروعة من الجهات المختصة.",
           ],
         },
       ],
     },
     {
-      id: "legal-basis",
-      heading: "4. الأساس القانوني للمعالجة",
+      id: "moderation",
+      heading: "4. السلامة والإشراف ومنع الاحتيال",
       blocks: [
         {
           type: "p",
-          text: "نعالج بياناتك بناءً على: تنفيذ العقد بيننا (تقديم الخدمة)، وموافقتك (مثل الإشعارات والإعلانات المخصّصة)، والمصلحة المشروعة (تحسين الخدمة ومنع الاحتيال)، والامتثال للالتزامات القانونية. يمكنك سحب موافقتك في أي وقت من إعدادات التطبيق.",
+          text: "للحفاظ على أمان مستخدمي سيميونا وتطبيق شروط الاستخدام، نستخدم الإجراءات الموضّحة أدناه، استنادًا إلى مصلحتنا المشروعة في حماية المستخدمين وتطبيق الشروط.",
+        },
+        {
+          type: "h3",
+          text: "أ. مراجعة المحادثات المُبلَّغ عنها بالذكاء الاصطناعي",
+        },
+        {
+          type: "p",
+          text: "عندما يُبلِّغ شخصان مختلفان على الأقل عن الحساب نفسه خلال 7 أيام (تحدّد إدارة سيميونا هذا العدد وهذه المدة)، أو عندما يطلب ذلك أحد مشرفي سيميونا في بلاغ محدّد، قد تُجرى مراجعة آلية بالذكاء الاصطناعي لهذا البلاغ.",
+        },
+        {
+          type: "ul",
+          items: [
+            "ما الذي يُقرأ: الرسائل المتبادلة بين صاحب البلاغ والحساب المُبلَّغ عنه فقط، في محادثة مباشرة أو محادثة متجر بينهما. لا تُقرأ المحادثات الجماعية مطلقًا، ولا رسائل أي شخص آخر.",
+            "اكتشاف الرسائل المزعجة (Spam): تستخدم المراجعة أيضًا عددَ المحادثات الأخرى التي أرسل إليها الحساب المُبلَّغ عنه الرسالة نفسها حرفيًا. لا تُقرأ تلك المحادثات ولا تُعرض؛ يُستخدم العدد فقط.",
+            "من يُجري المراجعة: مزوّد خدمات ذكاء اصطناعي (Anthropic) يعمل معالجًا للبيانات لصالحنا ووفق تعليماتنا. لا تُرسَل الأسماء ولا أسماء المستخدمين ولا أرقام الهواتف ولا عناوين البريد الإلكتروني، ويظهر الطرفان فقط بوصفهما «المُبلِّغ» و«المُبلَّغ عنه». وبموجب اتفاقنا مع المزوّد، لا يستخدم هذه البيانات لتدريب نماذجه.",
+            "النتيجة: تنتهي المراجعة إلى واحدة من: سليم، أو رسائل مزعجة، أو مخالفة، أو غير مؤكَّد، مع تحديد الرسائل التي استندت إليها.",
+            "ما قد يترتّب عليها: قد تؤدي الرسائل المزعجة الواضحة أو المخالفة الواضحة إلى تعليق مؤقت تلقائي للحساب، أما الحظر الدائم فيقرّره دائمًا شخص من فريقنا. وتُحال إلى مشرف بشري الحالاتُ غير المؤكَّدة، والحسابات الموثَّقة أو المشتركة، والبلاغات المتعلقة بالتهديد أو إيذاء النفس.",
+            "السجلات: تُسجَّل كل مراجعة (من طلبها، وسببها، والقرار المتّخذ). وتُخزَّن الرسائل المقتبسة مشفّرةً، ولا يُحتفظ بها إلا بالقدر اللازم لمعالجة الحالة وأي تظلّم بشأنها — لمدة أقصاها 12 شهرًا، أو أقل.",
+            "التظلّم: إذا عُلّق حسابك أو حُظر، يمكنك تقديم تظلّم من داخل التطبيق، ويتولّى مراجعته شخص من فريقنا. وتُتجاهل أي رسائل موجّهة إلى الذكاء الاصطناعي بقصد التأثير على نتيجة المراجعة.",
+          ],
+        },
+        {
+          type: "h3",
+          text: "ب. الحظر على مستوى الجهاز",
+        },
+        {
+          type: "p",
+          text: "إذا حظر أحد المشرفين حسابًا بسبب مخالفة جسيمة، فيجوز له أيضًا حظر الجهاز، لمنع عودة الشخص نفسه بحساب جديد.",
+        },
+        {
+          type: "ul",
+          items: [
+            "آلية العمل: نستخدم Google Play Integrity (ميزة Device Recall) على Android، و Apple DeviceCheck على iOS. تتيح لنا هاتان الخدمتان حفظ علامة صغيرة خاصة بالجهاز لدى Google أو Apple تبقى حتى بعد إعادة تثبيت التطبيق أو إعادة ضبط الجهاز. ولا نجمع لهذا الغرض رقم IMEI ولا عنوان MAC ولا الرقم التسلسلي ولا المُعرّف الإعلاني.",
+            "الأثر: لا يمكن من الجهاز المحظور إنشاء حسابات أو تسجيل الدخول إليها، ويظهر للشخص سبب الحظر وطريقة التظلّم.",
+            "قرار بشري: لا يحظر الجهازَ إلا شخص من فريقنا، ولا تحظره المراجعة الآلية أبدًا، ويمكن رفع الحظر عن الجهاز من لوحة الإدارة.",
+            "الحدّ من تكرار التسجيل: بشكل منفصل، يستخدم التطبيق مُعرّفًا للجهاز خاصًا بالتطبيق وحده للحدّ من تكرار إنشاء الحسابات من الجهاز نفسه، ويُخزَّن على خوادمنا بعد تحويله إلى قيمة مُعمّاة (Hash).",
+          ],
+        },
+      ],
+    },
+    {
+      id: "legal-basis",
+      heading: "5. الأساس القانوني للمعالجة",
+      blocks: [
+        {
+          type: "p",
+          text: "نعالج بياناتك بناءً على: تنفيذ العقد بيننا (تقديم الخدمة)، وموافقتك (مثل الإشعارات والإعلانات المخصّصة)، والمصلحة المشروعة (تحسين الخدمة ومنع الاحتيال وحماية المستخدمين وتطبيق الشروط)، والامتثال للالتزامات القانونية. يمكنك سحب موافقتك في أي وقت من إعدادات التطبيق.",
         },
       ],
     },
     {
       id: "sharing",
-      heading: "5. مشاركة البيانات",
+      heading: "6. مشاركة البيانات",
       blocks: [
         {
           type: "p",
@@ -135,7 +183,7 @@ const privacyAr: LegalDocument = {
           type: "ul",
           items: [
             "مع مستخدمين آخرين: يظهر ملفك العام ومنشوراتك ومنتجاتك للآخرين حسب إعداداتك؛ وتصل رسائلك للطرف الذي تراسله.",
-            "مع مزوّدي الخدمة: استضافة وبنية تحتية، Firebase (المصادقة والإشعارات)، Pusher (المحادثات الفورية)، ومعالج المدفوعات (Stripe) لإتمام عمليات الدفع.",
+            "مع مزوّدي الخدمة: استضافة وبنية تحتية، Firebase (المصادقة والإشعارات)، Pusher (المحادثات الفورية)، ومعالج المدفوعات (Stripe) لإتمام عمليات الدفع، ومزوّد ذكاء اصطناعي (Anthropic) لمراجعة البلاغات، و Google Play Integrity و Apple DeviceCheck لحظر الأجهزة (راجع البند 4).",
             "لأسباب قانونية: عند وجود التزام قانوني أو طلب رسمي، أو لحماية حقوقنا وسلامة المستخدمين.",
             "في حالات نقل الملكية: كجزء من اندماج أو استحواذ مع إخطارك مسبقًا.",
           ],
@@ -148,7 +196,7 @@ const privacyAr: LegalDocument = {
     },
     {
       id: "security",
-      heading: "6. حماية البيانات",
+      heading: "7. حماية البيانات",
       blocks: [
         {
           type: "ul",
@@ -166,17 +214,17 @@ const privacyAr: LegalDocument = {
     },
     {
       id: "retention",
-      heading: "7. مدة الاحتفاظ بالبيانات",
+      heading: "8. مدة الاحتفاظ بالبيانات",
       blocks: [
         {
           type: "p",
-          text: "نحتفظ ببياناتك طالما كان حسابك نشطًا أو بالقدر اللازم لتقديم الخدمة. عند حذف الحساب تُحذف بياناتك خلال فترة السماح المذكورة في صفحة حذف الحساب، باستثناء ما يلزم الاحتفاظ به قانونيًا (مثل سجلات المعاملات المالية للامتثال الضريبي والمحاسبي).",
+          text: "نحتفظ ببياناتك طالما كان حسابك نشطًا أو بالقدر اللازم لتقديم الخدمة. عند حذف الحساب تُحذف بياناتك خلال فترة السماح المذكورة في صفحة حذف الحساب، باستثناء ما يلزم الاحتفاظ به قانونيًا (مثل سجلات المعاملات المالية للامتثال الضريبي والمحاسبي). ويُحتفظ بسجلات مراجعات الإشراف والرسائل المقتبسة فيها وفق ما هو موضّح في البند 4.",
         },
       ],
     },
     {
       id: "your-rights",
-      heading: "8. حقوقك",
+      heading: "9. حقوقك",
       blocks: [
         {
           type: "ul",
@@ -196,7 +244,7 @@ const privacyAr: LegalDocument = {
     },
     {
       id: "children",
-      heading: "9. خصوصية القاصرين",
+      heading: "10. خصوصية القاصرين",
       blocks: [
         {
           type: "p",
@@ -206,7 +254,7 @@ const privacyAr: LegalDocument = {
     },
     {
       id: "international",
-      heading: "10. نقل البيانات دوليًا",
+      heading: "11. نقل البيانات دوليًا",
       blocks: [
         {
           type: "p",
@@ -216,7 +264,7 @@ const privacyAr: LegalDocument = {
     },
     {
       id: "changes",
-      heading: "11. تحديثات هذه السياسة",
+      heading: "12. تحديثات هذه السياسة",
       blocks: [
         {
           type: "p",
@@ -226,7 +274,7 @@ const privacyAr: LegalDocument = {
     },
     {
       id: "contact",
-      heading: "12. تواصل معنا",
+      heading: "13. تواصل معنا",
       blocks: [
         {
           type: "p",
@@ -302,24 +350,66 @@ const privacyEn: LegalDocument = {
             "Personalize content, suggestions, and ads based on your interests, country, and age band.",
             "Send operational notifications (messages, requests, order updates, subscription reminders).",
             "Measure performance, improve the App, detect crashes, and prevent abuse.",
+            "Review reports and enforce the Terms of Service, including the AI review of reported chats and device-level bans (see section 4).",
             "Comply with legal obligations and respond to lawful requests from authorities.",
           ],
         },
       ],
     },
     {
-      id: "legal-basis",
-      heading: "4. Legal basis for processing",
+      id: "moderation",
+      heading: "4. Safety, moderation and fraud prevention",
       blocks: [
         {
           type: "p",
-          text: "We process your data on the basis of: performance of our contract (providing the Service), your consent (e.g. notifications and personalized ads), legitimate interests (improving the Service and preventing fraud), and compliance with legal obligations. You can withdraw consent at any time in the App settings.",
+          text: "To keep Semiona users safe and enforce the Terms of Service, we use the measures described below, on the basis of our legitimate interest in keeping users safe and enforcing the Terms.",
+        },
+        { type: "h3", text: "a. AI review of reported chats" },
+        {
+          type: "p",
+          text: "When an account is reported by at least two different people within 7 days (the number and period are set by Semiona's administrators), or when a Semiona moderator requests it for a specific report, an automated review using artificial intelligence (AI) may be run on that report.",
+        },
+        {
+          type: "ul",
+          items: [
+            "What is read: only the messages exchanged between the person who made the report and the reported account, in a direct chat or a store chat between the two of them. Group chats are never read, and neither are messages with anyone else.",
+            "Spam detection: the review also uses a count of how many other chats the reported account sent the exact same message to. Those other chats are not read or shown; only the count is used.",
+            "Who carries it out: an AI provider (Anthropic) acting as our processor, on our instructions. Names, usernames, phone numbers and email addresses are not sent, and the two people appear only as \"reporter\" and \"reported\". Under our agreement with the provider, it does not use this data to train its models.",
+            "The outcome: the review concludes with one of clean, spam, violation, or unsure, together with the specific messages it relied on.",
+            "What can follow: clear spam or a clear violation can lead to an automatic temporary suspension of the account; a permanent ban is always decided by a person. Unsure results, verified or subscribed accounts, and reports involving threats or self-harm are passed to a human moderator.",
+            "Records: every review is logged (who requested it, why, and the decision). The quoted messages are stored encrypted and kept only as long as needed to handle the case and any appeal — up to 12 months, or less.",
+            "Appeals: if your account is suspended or banned, you can appeal from within the App, and appeals are handled by a person. Messages addressed to the AI in an attempt to influence the review are ignored.",
+          ],
+        },
+        { type: "h3", text: "b. Device-level bans" },
+        {
+          type: "p",
+          text: "If a moderator bans an account for a serious violation, they may also block the device, to stop the same person returning with a new account.",
+        },
+        {
+          type: "ul",
+          items: [
+            "How it works: we use Google Play Integrity (Device Recall) on Android and Apple DeviceCheck on iOS. These let us store a small flag for the device with Google or Apple that survives reinstalling the App or resetting the device. We do not collect the IMEI, MAC address, serial number or advertising ID for this.",
+            "Effect: a blocked device cannot be used to create accounts or sign in to them, and the person sees the reason and how to appeal.",
+            "Human decision: only a person can block a device — never the automated review — and a device can be unblocked from our admin dashboard.",
+            "Limiting repeat sign-ups: separately, the App uses a device identifier scoped to the App alone to limit repeated sign-ups from the same device; it is stored on our servers in hashed form.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "legal-basis",
+      heading: "5. Legal basis for processing",
+      blocks: [
+        {
+          type: "p",
+          text: "We process your data on the basis of: performance of our contract (providing the Service), your consent (e.g. notifications and personalized ads), legitimate interests (improving the Service, preventing fraud, keeping users safe and enforcing our Terms), and compliance with legal obligations. You can withdraw consent at any time in the App settings.",
         },
       ],
     },
     {
       id: "sharing",
-      heading: "5. Sharing your data",
+      heading: "6. Sharing your data",
       blocks: [
         {
           type: "p",
@@ -329,7 +419,7 @@ const privacyEn: LegalDocument = {
           type: "ul",
           items: [
             "With other users: your public profile, posts, and products are visible to others per your settings; your messages reach the party you write to.",
-            "With service providers: hosting and infrastructure, Firebase (authentication and notifications), Pusher (real-time chat), and our payment processor (Stripe) to complete payments.",
+            "With service providers: hosting and infrastructure, Firebase (authentication and notifications), Pusher (real-time chat), our payment processor (Stripe) to complete payments, an AI provider (Anthropic) to review reports, and Google Play Integrity and Apple DeviceCheck for device-level bans (see section 4).",
             "For legal reasons: where required by law or an official request, or to protect our rights and the safety of users.",
             "In a business transfer: as part of a merger or acquisition, with prior notice to you.",
           ],
@@ -342,7 +432,7 @@ const privacyEn: LegalDocument = {
     },
     {
       id: "security",
-      heading: "6. How we protect your data",
+      heading: "7. How we protect your data",
       blocks: [
         {
           type: "ul",
@@ -360,17 +450,17 @@ const privacyEn: LegalDocument = {
     },
     {
       id: "retention",
-      heading: "7. Data retention",
+      heading: "8. Data retention",
       blocks: [
         {
           type: "p",
-          text: "We keep your data for as long as your account is active or as needed to provide the Service. When you delete your account, your data is removed within the grace period described on the Account Deletion page, except for what we are legally required to retain (e.g. financial transaction records for tax and accounting compliance).",
+          text: "We keep your data for as long as your account is active or as needed to provide the Service. When you delete your account, your data is removed within the grace period described on the Account Deletion page, except for what we are legally required to retain (e.g. financial transaction records for tax and accounting compliance). Moderation review records and the messages quoted in them are kept as described in section 4.",
         },
       ],
     },
     {
       id: "your-rights",
-      heading: "8. Your rights",
+      heading: "9. Your rights",
       blocks: [
         {
           type: "ul",
@@ -390,7 +480,7 @@ const privacyEn: LegalDocument = {
     },
     {
       id: "children",
-      heading: "9. Children's privacy",
+      heading: "10. Children's privacy",
       blocks: [
         {
           type: "p",
@@ -400,7 +490,7 @@ const privacyEn: LegalDocument = {
     },
     {
       id: "international",
-      heading: "10. International data transfers",
+      heading: "11. International data transfers",
       blocks: [
         {
           type: "p",
@@ -410,7 +500,7 @@ const privacyEn: LegalDocument = {
     },
     {
       id: "changes",
-      heading: "11. Updates to this policy",
+      heading: "12. Updates to this policy",
       blocks: [
         {
           type: "p",
@@ -420,7 +510,7 @@ const privacyEn: LegalDocument = {
     },
     {
       id: "contact",
-      heading: "12. Contact us",
+      heading: "13. Contact us",
       blocks: [
         {
           type: "p",
